@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jhon Mark Palen’s web development portfolio, featuring responsive HTML and CSS examples and contact information.">
+  <title>Jhon Mark Palen | Web Development Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top">Jhon Mark Palen<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero wrap" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow">Web Development</p>
+        <h1 id="hero-heading">Jhon Mark<br><em>Palen.</em></h1>
+        <p>Explore three examples of how I use HTML and CSS to build layouts that work on phones, tablets, and desktops.</p>
+        <a class="button" href="#work">Explore sample projects</a>
+      </div>
+      <figure class="hero-art" aria-label="A stylized browser window with HTML angle brackets">
+        <div class="hero-window" aria-hidden="true">
+          <div class="browser-bar"><i></i><i></i><i></i></div>
+          <div class="window-body"><span>&lt;/&gt;</span></div>
+        </div>
+      </figure>
+    </section>
+
+    <section class="work-section wrap" id="work" aria-labelledby="work-heading">
+      <header class="section-heading">
+        <h2 id="work-heading">Sample projects<span>.</span></h2>
+        <p>Three examples of responsive web design.</p>
+      </header>
+
+      <div class="work-grid">
+        <article class="project">
+          <div class="project-art cafe-art" aria-hidden="true">
+            <div class="mock-page cafe-page">
+              <span class="mock-nav">SUNDAY COFFEE</span>
+              <span class="cafe-title">Slow mornings.<br>Good coffee.</span>
+              <span class="mock-button">The menu</span>
+              <span class="coffee-cup"></span>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-type">Small business</p>
+            <h3>Sunday Coffee</h3>
+            <p>A café landing page that puts the menu, opening hours, and location within easy reach.</p>
+            <details>
+              <summary>Project details</summary>
+              <p>The layout uses semantic sections and a responsive menu grid. High-contrast headings make the menu easy to scan on a phone.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-art atlas-art" aria-hidden="true">
+            <div class="mock-page atlas-page">
+              <span class="mock-nav">WEEKEND ATLAS</span>
+              <span class="atlas-title">Take the<br>scenic route.</span>
+              <span class="sun"></span>
+              <span class="hill hill-back"></span>
+              <span class="hill hill-front"></span>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-type">Travel guide</p>
+            <h3>Weekend Atlas</h3>
+            <p>A guide layout for comparing short trips by destination, travel time, and activities.</p>
+            <details>
+              <summary>Project details</summary>
+              <p>The layout uses reusable destination cards built with CSS Grid. The cards stack on small screens and keep the trip information in the same order.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-art study-art" aria-hidden="true">
+            <div class="mock-page study-page">
+              <span class="mock-nav">STUDY DESK</span>
+              <span class="study-title">Monday plan</span>
+              <span class="task-line"><b>✓</b> Review notes</span>
+              <span class="task-line"><b>✓</b> Draft outline</span>
+              <span class="task-line"><b>○</b> Practice quiz</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-type">Productivity</p>
+            <h3>Study Desk</h3>
+            <p>A static weekly planner that groups assignments, study sessions, and deadlines.</p>
+            <details>
+              <summary>Project details</summary>
+              <p>Flexbox aligns the task rows, and CSS custom properties keep spacing and colors consistent.</p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="wrap about-inner">
+        <div>
+          <h2 id="about-heading">About me<span>.</span></h2>
+          <p>I focus on web development, with an emphasis on clear layouts and websites that work across screen sizes.</p>
+        </div>
+        <div class="skills">
+          <h3>Techniques shown here</h3>
+          <ul>
+            <li>Semantic HTML</li>
+            <li>CSS Grid</li>
+            <li>Flexbox</li>
+            <li>Responsive design</li>
+            <li>Web accessibility</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section wrap" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Get in touch<span>.</span></h2>
+      <p>Have a website project in mind? Send me an email.</p>
+      <a class="contact-email" href="mailto:jmpalen.va@gmail.com">jmpalen.va@gmail.com</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Jhon Mark Palen</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
